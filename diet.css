@@ -1,0 +1,13 @@
+.navbar-brand img{
+    width: 50px;
+    border-radius: 30px;
+    -webkit-border-radius: 30px;
+    -moz-border-radius: 30px;
+    -ms-border-radius: 30px;
+    -o-border-radius: 30px;
+    border: 2px solid green;
+}
+.col-sm-6 h1{
+   margin: 50px;
+    color: brown;
+}
